@@ -27,7 +27,7 @@ namespace LaivastoAPI.Controllers
             return Ok("Laiva added successfully");
         }
 
-        // DELETE: api/Laiva/{id}
+        // DELETE: api/Laiva/{id} 
         [HttpDelete("{id}")]
         public ActionResult DeleteLaiva(int id)
         {
